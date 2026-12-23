@@ -1,0 +1,174 @@
+{
+  "data_basis": "bundled synthetic demonstration only",
+  "production_ready": false,
+  "human_review_required": true,
+  "input_records": {
+    "bank": 12,
+    "ledger": 14
+  },
+  "output_records": 26,
+  "candidate_pairs": 4,
+  "records_by_status": {
+    "bank": {
+      "exact_match_candidate": 4,
+      "ambiguous": 1,
+      "unmatched": 7
+    },
+    "ledger": {
+      "exact_match_candidate": 4,
+      "ambiguous": 2,
+      "unmatched": 8
+    }
+  },
+  "record_identity_and_amount_checks_passed": true,
+  "partitions": [
+    {
+      "entity": "SYNTHETIC_A",
+      "bank_account": "SYNTHETIC_ACCOUNT_A",
+      "currency": "EUR",
+      "bank": {
+        "input_records": 0,
+        "output_records": 0,
+        "input_signed_amount": "0.00",
+        "output_signed_amount": "0.00",
+        "status_records": {
+          "exact_match_candidate": 0,
+          "ambiguous": 0,
+          "unmatched": 0
+        },
+        "status_signed_amounts": {
+          "exact_match_candidate": "0.00",
+          "ambiguous": "0.00",
+          "unmatched": "0.00"
+        }
+      },
+      "ledger": {
+        "input_records": 1,
+        "output_records": 1,
+        "input_signed_amount": "150.00",
+        "output_signed_amount": "150.00",
+        "status_records": {
+          "exact_match_candidate": 0,
+          "ambiguous": 0,
+          "unmatched": 1
+        },
+        "status_signed_amounts": {
+          "exact_match_candidate": "0.00",
+          "ambiguous": "0.00",
+          "unmatched": "150.00"
+        }
+      }
+    },
+    {
+      "entity": "SYNTHETIC_A",
+      "bank_account": "SYNTHETIC_ACCOUNT_A",
+      "currency": "GBP",
+      "bank": {
+        "input_records": 12,
+        "output_records": 12,
+        "input_signed_amount": "2975.00",
+        "output_signed_amount": "2975.00",
+        "status_records": {
+          "exact_match_candidate": 4,
+          "ambiguous": 1,
+          "unmatched": 7
+        },
+        "status_signed_amounts": {
+          "exact_match_candidate": "1585.00",
+          "ambiguous": "300.00",
+          "unmatched": "1090.00"
+        }
+      },
+      "ledger": {
+        "input_records": 11,
+        "output_records": 11,
+        "input_signed_amount": "2740.00",
+        "output_signed_amount": "2740.00",
+        "status_records": {
+          "exact_match_candidate": 4,
+          "ambiguous": 2,
+          "unmatched": 5
+        },
+        "status_signed_amounts": {
+          "exact_match_candidate": "1585.00",
+          "ambiguous": "600.00",
+          "unmatched": "555.00"
+        }
+      }
+    },
+    {
+      "entity": "SYNTHETIC_A",
+      "bank_account": "SYNTHETIC_ACCOUNT_B",
+      "currency": "GBP",
+      "bank": {
+        "input_records": 0,
+        "output_records": 0,
+        "input_signed_amount": "0.00",
+        "output_signed_amount": "0.00",
+        "status_records": {
+          "exact_match_candidate": 0,
+          "ambiguous": 0,
+          "unmatched": 0
+        },
+        "status_signed_amounts": {
+          "exact_match_candidate": "0.00",
+          "ambiguous": "0.00",
+          "unmatched": "0.00"
+        }
+      },
+      "ledger": {
+        "input_records": 1,
+        "output_records": 1,
+        "input_signed_amount": "250.00",
+        "output_signed_amount": "250.00",
+        "status_records": {
+          "exact_match_candidate": 0,
+          "ambiguous": 0,
+          "unmatched": 1
+        },
+        "status_signed_amounts": {
+          "exact_match_candidate": "0.00",
+          "ambiguous": "0.00",
+          "unmatched": "250.00"
+        }
+      }
+    },
+    {
+      "entity": "SYNTHETIC_B",
+      "bank_account": "SYNTHETIC_ACCOUNT_A",
+      "currency": "GBP",
+      "bank": {
+        "input_records": 0,
+        "output_records": 0,
+        "input_signed_amount": "0.00",
+        "output_signed_amount": "0.00",
+        "status_records": {
+          "exact_match_candidate": 0,
+          "ambiguous": 0,
+          "unmatched": 0
+        },
+        "status_signed_amounts": {
+          "exact_match_candidate": "0.00",
+          "ambiguous": "0.00",
+          "unmatched": "0.00"
+        }
+      },
+      "ledger": {
+        "input_records": 1,
+        "output_records": 1,
+        "input_signed_amount": "200.00",
+        "output_signed_amount": "200.00",
+        "status_records": {
+          "exact_match_candidate": 0,
+          "ambiguous": 0,
+          "unmatched": 1
+        },
+        "status_signed_amounts": {
+          "exact_match_candidate": "0.00",
+          "ambiguous": "0.00",
+          "unmatched": "200.00"
+        }
+      }
+    }
+  ]
+}

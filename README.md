@@ -1,73 +1,74 @@
 # Hi, I'm Abhishek Dubey
 
-## Finance Transformation | AI & Automation | Enterprise SaaS | Process Improvement
+## Finance Transformation Lead | AI Automation & Finance Systems | Enterprise SaaS Implementation
 
-I work on finance transformation problems where process, controls, data and technology all need to come together. My background spans finance operations, revenue operations, SaaS implementation, process redesign and automation.
+I work on finance transformation: redesigning processes, strengthening controls and turning finance requirements into practical systems and automation. My experience spans **Order-to-Cash, Record-to-Report, Procure-to-Pay and intercompany**, rather than a single operations process.
 
-I use this GitHub to document finance problems I have worked on and recreate safe, non-confidential versions of the solutions. The aim is to show how I think about the problem, not just the code.
+My career has taken me from **HighRadius-focused transformation at Genpact**, to **SaaS implementation at HighRadius**, and now **finance transformation at OneAdvanced**, where I am on full-time secondment to the AI Finance Squad. I bring nearly 10 years of finance and implementation experience, including UK on-site delivery.
+
+I use **Claude Code and Claude Cowork** to accelerate solution design, build and testing. The process logic, reconciliation checks and Finance review come first.
 
 > ***AI is the capability. Transformation is the purpose.***
 
-## What I work on
-
-- Finance transformation and operating-model improvement
-- AI-enabled finance automation and exception management
-- Order-to-Cash, billing, renewals, revenue assurance and collections
-- Record-to-Report and intercompany process improvement
-- Enterprise SaaS implementation and solution delivery
-- Process design, controls, UAT, governance and benefits tracking
-
-## How I use AI in Finance Transformation
-
-In my current finance transformation work, I use **Claude and Claude Code** as delivery tools — not just for analysis or content generation.
-
-I use them to help turn finance requirements into working automation prototypes, develop and test business rules, investigate exceptions, accelerate solution design and create tools that Finance teams can use in day-to-day operations.
-
-The areas I work across include **month-end and reconciliation automation, bank reconciliation, GL workflows, billing, cash and treasury processes, Finance / FinOps reporting and exception management**.
-
-My approach is:
-
-**Finance problem → process redesign → control requirements → AI-assisted build → validation & UAT → productionisation → measurable outcome**
-
-The finance logic and controls remain the foundation. AI accelerates the build and investigation work; it does not replace accounting judgement, approvals or governance.
-
-[Read more about how I use AI in Finance Transformation →](AI_FINANCE_TRANSFORMATION.md)
-
 ## Selected work
 
-### [Billing & Revenue Hold Management Platform](https://github.com/Abhidubey310/billing-and-revenue-hold-management-platform)
+### 1. [AI Finance Exception Management](https://github.com/Abhidubey310/ai-finance-exception-management)
 
-A finance-controls case study for held billing orders. It classifies blockers, assigns ownership, prioritises cases by age and value, recommends the next action and includes a simple capacity/ROI model.
+**Public synthetic demonstration.** Deterministic controls identify and route exceptions across O2C, P2P, R2R, Intercompany and Treasury. An offline assistant stub demonstrates the investigation layer without a live model or API key; Finance retains the decision. This is my lead example of combining AI-assisted investigation with traceable finance controls.
 
-### [AI Finance Exception Management](https://github.com/Abhidubey310/ai-finance-exception-management)
+[Read the short project case study](https://github.com/Abhidubey310/ai-finance-exception-management/blob/main/docs/linkedin_project_case_study.md)
 
-A practical example of how deterministic finance controls and AI assistance can work together. The project covers exception handling across O2C, P2P, R2R, Intercompany and Treasury, while keeping the final finance decision with a human reviewer.
+### 2. [Bank Reconciliation Automation — Synthetic Case Study](case-studies/bank-reconciliation/README.md)
 
-### [ARR Cleanse & Customer Segmentation Engine](https://github.com/Abhidubey310/arr-cleanse-customer-segmentation-engine)
+**Public synthetic demonstration; separate from my delivered professional work.** A runnable transaction-matching example with fictional bank and ledger CSVs. It proposes unique exact matches, keeps ambiguous candidates and unmatched transactions visible, and accounts for every input record. Includes repeatable tests, sample outputs and explicit limitations.
 
-A recurring-revenue transformation model that takes subscription-level data, aggregates it to customer level and routes each account to the right commercial action using transparent business rules.
+### 3. [Finance Operations (FinOps) Platform — In Progress](case-studies/finops-platform/README.md)
 
-### [Contract Renewal Alignment Engine](https://github.com/Abhidubey310/contract-renewal-alignment-engine)
+**Professional project in development; public design summary only.** Developing a central platform for collections, cash application, billing and disputes, with DSO, aged-debt and unapplied-cash reporting. Cash received and cash applied remain distinct. This is not presented as a released product, and no employer code, data or internal screens are published here.
 
-A renewal-transformation prototype for customers with fragmented contracts, misaligned renewal dates and inconsistent structures. It turns contract data into a clear customer-level recommendation with an auditable reason.
+### 4. [Billing & Revenue Hold Management Platform](https://github.com/Abhidubey310/billing-and-revenue-hold-management-platform)
+
+**Public synthetic demonstration.** A finance-controls case study that classifies billing blockers, assigns ownership and prioritises cases by age and value. The capacity/ROI model is illustrative, not a claim about results achieved with this public demo.
+
+### 5. [ARR Cleanse & Customer Segmentation Engine](https://github.com/Abhidubey310/arr-cleanse-customer-segmentation-engine)
+
+**Public synthetic demonstration.** A recurring-revenue transformation model that aggregates subscription data to customer level and routes each account to a commercial action using transparent business rules.
+
+### 6. [Contract Renewal Alignment Engine](https://github.com/Abhidubey310/contract-renewal-alignment-engine)
+
+**Public synthetic demonstration.** A renewal-transformation prototype for fragmented contracts and misaligned renewal dates, producing customer-level recommendations with auditable reasons.
+
+## Current professional focus
+
+- **AI-enabled finance transformation:** process mapping, use-case prioritisation, solution design, validation and Finance adoption.
+- **Reconciliation and close:** delivered bank reconciliation automation; building and testing GL-posting and month-end-close workflows with Finance review.
+- **Finance operations and reporting:** developing the FinOps platform described above; billing controls, cash application, collections and management reporting.
+- **Commercial and systems transformation:** Salesforce renewal automation, contract consolidation, ARR cleanse and the handoff into NetSuite billing.
+- **Decision support:** a Customer Health Score application with weighted indicators, portfolio trends and customer-level drill-downs.
+
+These describe my professional scope. They do not imply that every workplace solution is public, production-released or reproduced in this portfolio.
 
 ## How I approach transformation
 
-**Business problem → current-state analysis → root cause → target process → controls → automation / AI → testing & UAT → adoption → measurable outcome**
+**Finance problem → current-state process → target process and controls → build → validation and UAT → adoption → benefits tracking**
 
-I try to keep solutions practical for Finance teams, understandable to business stakeholders and realistic to implement with Technology teams.
+I start with the process owner, business rules and evidence needed to trust an output. AI helps with prototyping, investigation, tests and documentation; it does not replace accounting judgement, approvals or governance.
+
+[How I use AI in Finance Transformation](AI_FINANCE_TRANSFORMATION.md)
 
 ## Platforms and tools
 
-- **Finance / business systems:** HighRadius, Salesforce, NetSuite, ServiceNow
-- **Automation / analytics:** Python, pandas, Excel VBA, Power Query
-- **AI-assisted delivery:** Claude, Claude Code, workflow design, classification, exception analysis and assisted review
-- **Implementation:** requirements, solution design, data mapping, testing, UAT, workshops, go-live support and handover
+- **Finance and business systems:** HighRadius, Salesforce, NetSuite, Microsoft Dynamics, BlackLine and ServiceNow.
+- **AI-assisted delivery:** Claude, Claude Code and Claude Cowork.
+- **Automation and analytics:** Python, pandas, Excel VBA, Power Query and Power BI.
+- **Implementation:** requirements, solution design, data mapping, workshops, testing, UAT, go-live support and handover.
 
 ## About this portfolio
 
-Everything published here is independently recreated using synthetic data and generic scenarios. No confidential employer information, proprietary source code, customer data, credentials, internal prompts or personally identifiable information is included.
+The public demonstrations are independently recreated using **synthetic data and generic rules**. They are not employer implementations. The FinOps page is explicitly an in-progress design summary, not a downloadable product.
 
-## Professional focus
+No confidential employer information, proprietary code, customer records, credentials, internal prompts or private financial figures are included. Demo counts and values refer only to the bundled fictional examples, not professional ROI.
 
-I am particularly interested in **Finance Transformation, AI & Automation, Enterprise SaaS Implementation, Intelligent Finance Operations, Process Improvement and Solution Consulting**.
+My focus is **Finance Transformation, AI Automation, Finance Systems, Enterprise SaaS Implementation and Solution Consulting**.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/abhidubey310/)

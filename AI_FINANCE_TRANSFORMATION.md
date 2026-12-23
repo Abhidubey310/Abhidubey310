@@ -2,79 +2,60 @@
 
 AI is most useful to me when it helps turn a finance problem into a working, controlled solution faster.
 
-In my current finance transformation work, I use tools including **Claude and Claude Code** to support solution design, rapid prototyping, rule development, testing and documentation. I do not treat AI as a replacement for finance judgement or controls.
+I am on full-time secondment to OneAdvanced's AI Finance Squad, following transformation work at Genpact and enterprise SaaS implementation at HighRadius. I use **Claude, Claude Code and Claude Cowork** for solution design, rapid prototyping, rule development, testing and documentation. They are delivery tools, not a substitute for finance judgement.
 
-## Where I use it
+## What that looks like in practice
 
-Typical use cases include:
+| Work area | Current description | What is public here |
+| --- | --- | --- |
+| Bank reconciliation | Delivered automation to match transactions to ledger records and flag unmatched items | An independently recreated [synthetic matching demonstration](case-studies/bank-reconciliation/README.md), not workplace code |
+| GL and month-end close | Building and testing workflows with Finance review | Approach and controls only; no internal workflows or data |
+| Billing controls | Built a tool to identify invoice blockers and guide release checks | A separate [synthetic billing-controls case study](https://github.com/Abhidubey310/billing-and-revenue-hold-management-platform) |
+| Finance operations reporting | FinOps platform in development for collections, cash application, billing and disputes | An [in-progress design summary](case-studies/finops-platform/README.md), not a released product |
+| Finance exceptions | AI-assisted investigation around deterministic controls | A [synthetic cross-finance demonstration](https://github.com/Abhidubey310/ai-finance-exception-management) with an offline assistant stub |
 
-- month-end and reconciliation automation;
-- bank reconciliation and transaction matching;
-- GL and journal workflow automation;
-- billing and revenue-process automation;
-- cash and treasury workflows;
-- Finance / FinOps reporting;
-- exception investigation and root-cause analysis; and
-- recurring operational tasks where rules, controls and evidence can be made more consistent.
+Public demo outputs are not evidence of workplace ROI, model performance or production acceptance.
 
 ## My delivery approach
 
-**Finance problem → current process → control requirements → AI-assisted design/build → validation → UAT → productionisation → measurable outcome**
+**Finance problem → current process → control requirements → AI-assisted design/build → validation → UAT → adoption → benefits tracking**
 
 ### 1. Start with the finance problem
 
-Before building anything, I define the business issue, process owner, expected outcome, control requirements and where human judgement is still required.
+Define the issue, process owner, expected outcome, source data, control requirements and where human judgement remains necessary.
 
 ### 2. Translate requirements into structured logic
 
-I break the process into:
+Specify business rules, exception scenarios, ownership, required evidence, approval points and reconciliation checks before building the solution.
 
-- source data and required fields;
-- business rules;
-- exception scenarios;
-- ownership and escalation;
-- expected outputs;
-- approval points; and
-- reconciliation/control checks.
+### 3. Use AI to accelerate the build
 
-### 3. Use Claude / Claude Code as a build accelerator
+Use Claude Code and Claude Cowork to help turn those requirements into prototypes, scripts, validation rules, tests and documentation. AI-generated logic still needs to be checked against the agreed finance rules.
 
-I use AI to help convert those requirements into working prototypes, scripts, validation logic, test scenarios, workflow ideas and documentation.
+### 4. Validate and reconcile the outputs
 
-The important point is that the finance logic comes first. AI accelerates the build; it does not define the accounting policy or make an uncontrolled financial decision.
+Check completeness, totals, unmatched items, duplicates and edge cases. Keep cash received separate from cash applied and do not hide missing data behind an aggregate KPI.
 
-### 4. Validate against the business rules
+### 5. Test with Finance users
 
-Outputs are reconciled back to source data and tested against expected scenarios. Exceptions are reviewed explicitly rather than hidden by automation.
+Use UAT to check the business rules, controls, exception ownership and whether the output is actually usable. Passing a synthetic test suite is not the same as passing business UAT.
 
-### 5. Run UAT with Finance users
+### 6. Prepare for controlled delivery
 
-The solution is tested with the people who understand the process, including edge cases, controls, ownership and operational usability.
+A production implementation needs appropriate access, logging, change control, approvals and segregation of duties. A public prototype does not establish that these controls are deployed.
 
-### 6. Productionise with appropriate technology controls
+### 7. Measure the outcome honestly
 
-A production implementation may use ERP, CRM, workflow, cloud, reporting and approved enterprise-AI services. Access, logging, approvals and segregation of duties remain part of the design.
+Track manual effort, cycle time, control quality, data quality and decision usefulness. Distinguish measured results from expected benefits, and label illustrative demo values clearly.
 
-### 7. Measure the outcome
+## What stays human-controlled
 
-The final question is not whether AI was used. It is whether the change reduced manual effort, improved control, accelerated cycle time, improved data quality or gave Finance better visibility.
+AI may prepare, summarise, classify and suggest. It must not independently approve material journals, release payments, recognise revenue, change contractual terms or critical master data, override approval limits, or close material finance exceptions.
 
-## What I keep human-controlled
+The authorised Finance owner remains accountable for the decision.
 
-I would not allow an AI assistant to independently:
+## Portfolio boundary
 
-- post or approve material journals;
-- release payments;
-- recognise revenue;
-- change contractual terms;
-- change critical master data;
-- override approval limits; or
-- close material finance exceptions without appropriate review.
-
-AI can prepare, summarise, classify, suggest and accelerate. The controlled finance decision remains with the authorised person.
-
-## How this appears in my public GitHub
-
-The repositories in this portfolio are safe, independently recreated examples using synthetic data. They show the same type of thinking — business rules, controls, automation, exception handling, testing and measurable outcomes — without exposing employer data, customer information, proprietary source code or internal prompts.
+The public examples use fictional entities, synthetic data and generic rules. No employer data, customer information, proprietary code, internal prompts or confidential financial figures are published. Professional delivery, public demonstration and work in progress are labelled separately.
 
 > ***AI is the capability. Transformation is the purpose.***
